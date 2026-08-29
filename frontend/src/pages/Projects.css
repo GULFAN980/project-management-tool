@@ -1,0 +1,527 @@
+.projects-page {
+  min-height: 100vh;
+  padding: 40px;
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(99, 102, 241, 0.12),
+      transparent 30%
+    ),
+    #f6f7fb;
+
+  color: #1f2937;
+}
+
+.projects-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.projects-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 35px;
+}
+
+.nav-link-btn {
+  border: none;
+  background: transparent;
+
+  color: #4f46e5;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  padding: 8px 0;
+}
+
+.nav-link-btn:hover {
+  color: #312e81;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 32px;
+}
+
+.page-label {
+  display: inline-block;
+
+  padding: 6px 12px;
+
+  background: #eef2ff;
+  color: #4f46e5;
+
+  border-radius: 20px;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.projects-title h1 {
+  margin: 14px 0 10px;
+
+  font-size: 42px;
+  line-height: 1.1;
+
+  color: #1f2937;
+}
+
+.projects-title p {
+  margin: 0;
+
+  max-width: 600px;
+
+  color: #6b7280;
+
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.new-project-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  padding: 13px 20px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #4f46e5;
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.new-project-btn span {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.new-project-btn:hover {
+  background: #3730a3;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 25px
+    rgba(79, 70, 229, 0.25);
+}
+
+
+/* =========================
+   PROJECT SUMMARY
+========================= */
+
+.projects-summary {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 18px;
+
+  margin-bottom: 35px;
+}
+
+.summary-card {
+  background: white;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 14px;
+
+  padding: 22px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+
+  transition: 0.2s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 10px 30px
+    rgba(0, 0, 0, 0.06);
+}
+
+.summary-number {
+  font-size: 30px;
+
+  font-weight: 700;
+
+  color: #4f46e5;
+}
+
+.summary-label {
+  font-size: 14px;
+
+  color: #6b7280;
+}
+
+
+/* =========================
+   PROJECT GRID
+========================= */
+
+.projects-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 22px;
+}
+
+.project-item {
+  background: white;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 16px;
+
+  padding: 22px;
+
+  display: flex;
+  flex-direction: column;
+
+  min-height: 240px;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.project-item:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 18px 40px
+    rgba(0, 0, 0, 0.08);
+}
+
+
+/* PROJECT HEADER */
+
+.project-card-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.project-icon {
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #eef2ff;
+
+  border-radius: 12px;
+
+  font-size: 20px;
+}
+
+
+/* STATUS */
+
+.project-status {
+  padding: 6px 11px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  background: #f3f4f6;
+
+  color: #4b5563;
+}
+
+.project-status.active {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.project-status.completed {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.project-status.in-progress {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+
+/* PROJECT CONTENT */
+
+.project-item h3 {
+  margin: 0 0 10px;
+
+  font-size: 20px;
+
+  color: #1f2937;
+}
+
+.project-description {
+  margin: 0;
+
+  color: #6b7280;
+
+  line-height: 1.6;
+
+  flex-grow: 1;
+}
+
+
+/* META */
+
+.project-meta {
+  margin-top: 20px;
+
+  padding-top: 15px;
+
+  border-top:
+    1px solid #f1f5f9;
+
+  font-size: 12px;
+
+  color: #9ca3af;
+}
+
+
+/* FOOTER */
+
+.project-footer {
+  margin-top: 16px;
+
+  display: flex;
+  justify-content: flex-end;
+}
+
+.view-project-btn {
+  border: none;
+
+  background: transparent;
+
+  color: #4f46e5;
+
+  font-weight: 600;
+
+  font-size: 14px;
+
+  cursor: pointer;
+
+  padding: 5px 0;
+}
+
+.view-project-btn:hover {
+  color: #312e81;
+}
+
+
+/* =========================
+   STATES
+========================= */
+
+.state-card {
+  background: white;
+
+  border:
+    1px solid #e5e7eb;
+
+  border-radius: 18px;
+
+  padding: 60px 25px;
+
+  text-align: center;
+
+  max-width: 700px;
+
+  margin: 40px auto;
+}
+
+.state-card h2,
+.state-card h3 {
+  margin-top: 15px;
+
+  color: #1f2937;
+}
+
+.state-card p {
+  color: #6b7280;
+
+  max-width: 500px;
+
+  margin:
+    10px auto
+    25px;
+
+  line-height: 1.6;
+}
+
+.empty-icon {
+  font-size: 48px;
+}
+
+.state-icon {
+  width: 45px;
+  height: 45px;
+
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #fee2e2;
+
+  color: #dc2626;
+
+  font-weight: 700;
+
+  font-size: 20px;
+}
+
+.retry-btn {
+  padding: 11px 18px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #4f46e5;
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.retry-btn:hover {
+  background: #3730a3;
+}
+
+
+/* LOADER */
+
+.loader {
+  width: 32px;
+  height: 32px;
+
+  margin: auto;
+
+  border: 4px solid #e5e7eb;
+
+  border-top-color: #4f46e5;
+
+  border-radius: 50%;
+
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 950px) {
+
+  .projects-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+  .projects-title h1 {
+    font-size: 36px;
+  }
+}
+
+
+@media (max-width: 650px) {
+
+  .projects-page {
+    padding: 20px;
+  }
+
+  .projects-navigation {
+    margin-bottom: 25px;
+  }
+
+  .projects-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 22px;
+  }
+
+  .projects-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-title h1 {
+    font-size: 32px;
+  }
+
+  .new-project-btn {
+    width: 100%;
+  }
+}

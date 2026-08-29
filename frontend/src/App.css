@@ -1,0 +1,83 @@
+.app-layout {
+  min-height: 100vh;
+
+  background: var(--bg-primary);
+  color: var(--text-primary);
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.app-main {
+  min-height: calc(100vh - 70px);
+}
+
+/* GLOBAL DARK MODE SUPPORT */
+
+[data-theme="dark"] .dashboard-page,
+[data-theme="dark"] .projects-page,
+[data-theme="dark"] .project-details-page,
+[data-theme="dark"] .task-board-page {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .dashboard-page h1,
+[data-theme="dark"] .dashboard-page h2,
+[data-theme="dark"] .dashboard-page h3,
+[data-theme="dark"] .projects-page h1,
+[data-theme="dark"] .projects-page h2,
+[data-theme="dark"] .projects-page h3,
+[data-theme="dark"] .project-details-page h1,
+[data-theme="dark"] .project-details-page h2,
+[data-theme="dark"] .project-details-page h3,
+[data-theme="dark"] .task-board-page h1,
+[data-theme="dark"] .task-board-page h2,
+[data-theme="dark"] .task-board-page h3 {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .stat-card,
+[data-theme="dark"] .progress-card,
+[data-theme="dark"] .recent-project-card,
+[data-theme="dark"] .project-item,
+[data-theme="dark"] .details-card,
+[data-theme="dark"] .task-card,
+[data-theme="dark"] .task-modal,
+[data-theme="dark"] .empty-projects,
+[data-theme="dark"] .empty-dashboard {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] p,
+[data-theme="dark"] .project-description,
+[data-theme="dark"] .task-card p,
+[data-theme="dark"] .details-card p,
+[data-theme="dark"] .board-title-row p,
+[data-theme="dark"] .projects-title p {
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] textarea,
+[data-theme="dark"] select {
+  background: #111827;
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .kanban-column {
+  background: #18202f;
+}
+
+[data-theme="dark"] .column-header span {
+  background: #374151;
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] hr {
+  border-color: var(--border-color);
+}
